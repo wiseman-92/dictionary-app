@@ -4,20 +4,64 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: rgb(250, 244, 237);
-    
+    background: linear-gradient(135deg, #fdf7f0, #f2e8dc);
+    font-family: Arial, sans-serif;
+    color: #333;
 }
-#inp{
+
+#dictionary {
+    width: min(90vw, 480px);
+    padding: 24px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    color: #2f4f4f;
+}
+
+#inp {
     border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+    font-size: 1rem;
 }
-#search{
+
+#search {
     border-radius: 10px;
-    background-color: aqua;
+    border: none;
+    background-color: #4db6ac;
+    color: white;
+    padding: 10px 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
 }
-.results{
+
+#search:hover {
+    background-color: #399f95;
+}
+
+.results {
     width: 100%;
     max-height: 100%;
-    padding: 5em;
-    background-color: white;
+    padding: 1.2rem;
+    background-color: #fafafa;
     border-radius: 10px;
+    border: 1px solid #ececec;
+    line-height: 1.5;
+}
+
+.results audio {
+    margin-top: 8px;
+    width: 100%;
 }
